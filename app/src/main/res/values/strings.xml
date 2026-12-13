@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Electricity Bill Estimator</string>
+    <string name="student_name">Muhammad Ilman Fikry Bin Mohd Faiz</string>
+    <string name="student_id">2023466248</string>
+    <string name="course_info">ICT602 - Mobile Technology</string>
+    <string name="copyright_text">© 2026 UiTM ICT602 Individual Assignment. All Rights Reserved.</string>
+    <string name="github_url">https://github.com/ilmangsga/ElectricityBillEstimator</string>
+    <string name="app_instructions">
+        How to Use This App:\n\n
+        1. Select the billing Month (Jan - Dec) from the dropdown.\n
+        2. Enter electricity usage in kWh (minimum 1, maximum 1000).\n
+        3. Select your government rebate percentage (0% to 5%).\n
+        4. Tap Calculate &amp; Save to view Total Charges and Final Cost immediately and store the record.\n
+        5. Tap View Saved Bills to see your monthly history. Tap any item in the list to edit or delete it.
+    </string>
+</resources>
